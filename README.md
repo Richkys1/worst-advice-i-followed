@@ -1,8 +1,8 @@
 # Worst Advice I Followed
 
-[![make.fun bounty](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?ref=xmc7n7gx)
-[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/Richkys1/worst-advice-i-followed/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?ref=xmc7n7gx)
-[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/Richkys1/worst-advice-i-followed/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?ref=xmc7n7gx)
+[![make.fun bounty](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/c/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/Richkys1/worst-advice-i-followed/rank.svg)](https://make.fun/c/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/Richkys1/worst-advice-i-followed/reward.svg)](https://make.fun/c/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
 
 A one-line confession for the make.fun bounty
 [One Line: The Worst Advice You Ever Actually Followed](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?ref=xmc7n7gx).
